@@ -1,0 +1,25 @@
+# ── Dependencies ──────────────────────────────────────────
+node_modules/
+
+# ── Environment — NEVER commit these ──────────────────────
+.env
+.env.local
+.env.production
+.env.staging
+
+# ── Uploaded files (user content) ─────────────────────────
+uploads/
+
+# ── Logs ──────────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+
+# ── OS ────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Build / misc ──────────────────────────────────────────
+dist/
+coverage/
+.nyc_output/

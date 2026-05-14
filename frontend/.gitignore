@@ -1,0 +1,31 @@
+# ── Dependencies ──────────────────────────────────────────
+node_modules/
+
+# ── Environment — NEVER commit these ──────────────────────
+.env
+.env.local
+.env.production
+.env.staging
+
+# ── Build output ──────────────────────────────────────────
+dist/
+dist-ssr/
+build/
+
+# ── Vite cache ────────────────────────────────────────────
+.vite/
+vite.config.js.timestamp-*
+
+# ── Logs ──────────────────────────────────────────────────
+*.log
+npm-debug.log*
+
+# ── OS ────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── TypeScript (if added later) ───────────────────────────
+*.tsbuildinfo
+
+# ── Testing ───────────────────────────────────────────────
+coverage/
