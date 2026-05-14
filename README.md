@@ -2,7 +2,7 @@
 
 A full-stack blogging platform where you can speak your thoughts in Hindi or English and publish a professionally written blog in seconds. Built with the MERN stack, powered by Groq AI for content generation and Whisper for voice transcription.
 
-![InkAI Banner](https://via.placeholder.com/1200x400/ff8410/ffffff?text=InkAI+—+Write+with+your+voice)
+
 
 ---
 
